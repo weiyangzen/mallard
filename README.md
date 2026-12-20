@@ -1,11 +1,11 @@
 # Mallard
 
-Mallard is an **MIT-licensed open diagram language standard** and headless monochrome reference toolkit.
+Mallard is an **MITNC-1.0 (MIT + No Claude) open diagram language standard** and headless monochrome reference toolkit.
 It is a strict superset of pinned `mermaid@11.14.0` (covering all 30 upstream diagram types with lossless
 opaque passthrough for unknown keywords) extended with **3 families / 7 classes of mathematical topologies**
 for Agent and Human-Agent Interaction (HAI) systems, plus bidirectional **Graph ↔ Matrix** algebra and seven mathematical dialects.
 
-> **中文简介**：Mallard 是 MIT 协议开源的图表语言标准与纯黑白无头参考工具集（Mermaid v11.14.0 严格超集 + 7 类 Agent/HAI 数学拓扑 + `mallard:` 单文件围栏元数据规范）。
+> **中文简介**：Mallard 是 MITNC-1.0（MIT + No Claude）协议开源的图表语言标准与纯黑白无头参考工具集（Mermaid v11.14.0 严格超集 + 7 类 Agent/HAI 数学拓扑 + `mallard:` 单文件围栏元数据规范）。
 
 ---
 
@@ -13,9 +13,9 @@ for Agent and Human-Agent Interaction (HAI) systems, plus bidirectional **Graph 
 
 Mallard is the shared diagram layer behind both editions of the FastMD Markdown viewer:
 
-- **[weiyangzen/mallard](https://github.com/weiyangzen/mallard)** (this repository, **MIT**):
+- **[weiyangzen/mallard](https://github.com/weiyangzen/mallard)** (this repository, **MITNC-1.0**):
   The standalone diagram specification, AST/IR/envelope/canvas JSON Schemas, Mermaid compatibility suite, Agent/HAI topology dialects, bidirectional Graph ↔ Matrix projections, strictly monochrome (`chroma = 0`) SVG reference renderer, and the headless `mallard` CLI.
-- **[weiyangzen/openfastmd](https://github.com/weiyangzen/openfastmd)** (**MIT**, Open Edition):
+- **[weiyangzen/openfastmd](https://github.com/weiyangzen/openfastmd)** (**MITNC-1.0**, Open Edition):
   Cross-platform offline Markdown viewer & inline editor (macOS, Windows 11, Ubuntu, iOS, Android, Web) that embeds Mallard with a single **monochrome wireframe (`chroma = 0`)** read-only diagram surface and lossless `mallard:` fence preservation.
 - **FastMD** (Commercial Closed Edition):
   Uses the exact same Mallard syntax and single-file `mallard:` YAML fence envelope, adding a multi-style polychrome visual studio (21 style presets + background programs) and a coupled interactive canvas that writes visual edits back directly to the same Markdown fence without creating sidecar files.
@@ -94,4 +94,4 @@ For a single standalone SVG the renderer derives a deterministic scope. For a co
 
 ## License & Contributions
 
-MIT License (see `LICENSE`). Contributions submitted to `weiyangzen/mallard` are accepted under MIT.
+**MIT + No Claude (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** (see [`LICENSE`](LICENSE)). Excludes Anthropic, Claude, and Claude Code. Contributions submitted to `weiyangzen/mallard` are accepted under MITNC-1.0.
